@@ -79,4 +79,22 @@
     "version": "2026.05.06",
     "url": "https://github.com/genebygene/mitotree/releases/download/2026.05.06/mitotree-rcrs-2026.05.06.zip"
   }]
+},{
+  "id": "yfull-mtree-rsrs",
+  "latest": "1.02.24222",
+  "url": "https://github.com/YFullTeam/MTree",
+  "description": "YFull MTree (RSRS Human mtDNA)",
+  "releases": [{
+    "version": "1.02.24222",
+    "url": "https://github.com/YFullTeam/MTree/releases/download/haplogrep-1.02.24222/yfull-mtree-rsrs-1.02.24222.zip"
+  }]
+},{
+  "id": "yfull-mtree-rcrs",
+  "latest": "1.02.24222",
+  "url": "https://github.com/YFullTeam/MTree",
+  "description": "YFull MTree (rCRS Human mtDNA)",
+  "releases": [{
+    "version": "1.02.24222",
+    "url": "https://github.com/YFullTeam/MTree/releases/download/haplogrep-1.02.24222/yfull-mtree-rcrs-1.02.24222.zip"
+  }]
 }]
